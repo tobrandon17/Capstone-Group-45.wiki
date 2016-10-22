@@ -1,1 +1,1 @@
-Welcome to the Capstone-Group-45 wiki!
+]Updates](https://github.com/tobrandon17/Capstone-Group-45/wiki/Boeing-Project-Weekly-Update)
