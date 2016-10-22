@@ -1,5 +1,5 @@
 [Week 3 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-3-Update)
 
-[Week 4 Update]()
+[Week 4 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-4-Update)
 
 [Week 5 Update]()
