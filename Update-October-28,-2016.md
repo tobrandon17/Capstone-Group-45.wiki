@@ -1,0 +1,5 @@
+Progress: We have revised the problem statement to the best of our abilities and have created a rough draft of our requirements document. We have also contacted our instructor in which she has suggested that our requirements document should be more along the lines of a case analysis since it is a research project.
+
+Plan: We will be editing our requirements document and putting it into tex format. Our client has notified our team that she will be out of town in the next coming week. With this, we will need to receive a signature the following week for both of our documents. We will also be signing the NDA around that time. 
+
+Problem: We are having difficulties of obtaining our client's signature in general since she is out of town and seems to be busy during work hours. We have also not received a response from our instructors regarding our problem statement though numerous emails have been sent.
