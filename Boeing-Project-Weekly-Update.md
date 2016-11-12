@@ -5,3 +5,5 @@
 [Week 5 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-5-Update)
 
 [Week 6 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-6-Update)
+
+[Week 7 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-7-Update)
