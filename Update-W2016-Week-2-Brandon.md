@@ -1,0 +1,5 @@
+Progress: We have contacted our client once more to iron out the details of our visit to Everett, WA. However, we have yet to receive a response from her so the trip has yet to be confirmed. Our group has begun writing our plans in advance in the case there is no itinerary prepared for us. The plan contains questions we may ask to potential employees we may speak to as well as a list of things we must request from our client to review such as blueprints.
+
+Plan: Our plan to move forward at the moment relies heavily on our client's response at this time. We will be continuing to make attempts to reach her in order to make the visit happen and go smoothly. We potentially may request a conference call with her once again to get quicker answers to our questions. 
+
+Problem: As stated above, the time of the visit is approaching quickly but we have yet to receive confirmation from our client regarding our visit.
