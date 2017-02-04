@@ -10,3 +10,6 @@ https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-michael-w2
 
 [Week 3]
 https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-Week-3
+
+[Week 4]
+https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-week-4
