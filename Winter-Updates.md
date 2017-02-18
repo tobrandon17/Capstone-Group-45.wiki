@@ -20,3 +20,7 @@ https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-1-4-Update-Winter_MT
 
 https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-w5
 https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-5-Update-Winter_MT
+
+[Week 6]
+
+https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-w6
