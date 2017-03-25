@@ -14,4 +14,4 @@
 
 [Week 10 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-10-Updates)
 
-[Winter Updates] (https://github.com/tobrandon17/Capstone-Group-45/wiki/Winter-Updates)
+[Winter Updates](https://github.com/tobrandon17/Capstone-Group-45/wiki/Winter-Updates)
