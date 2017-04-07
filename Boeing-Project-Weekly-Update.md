@@ -1,3 +1,5 @@
+[Winter Updates](https://github.com/tobrandon17/Capstone-Group-45/wiki/Winter-Updates)
+
 [Week 3 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-3-Update)
 
 [Week 4 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-4-Update)
@@ -13,5 +15,3 @@
 [Week 9 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-9-Update)
 
 [Week 10 Update](https://github.com/tobrandon17/Capstone-Group-45/wiki/Week-10-Updates)
-
-[Winter Updates](https://github.com/tobrandon17/Capstone-Group-45/wiki/Winter-Updates)
