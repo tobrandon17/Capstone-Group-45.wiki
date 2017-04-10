@@ -1,0 +1,5 @@
+Progress: Over spring break, our team had traveled down to the Boeing Everett Factory. We were then given a tour to understand the general layout of the programs in progress as well as the locations of the parking lots. This was done through the use of the existing shuttle system on the premises. Our client then assisted us and answered a variety of questions pertaining to the logistics of their databases. We were then given access to a variety of Boeing resources providing us data for the development of the algorithm.
+
+Plan: At this time, each member has been working individually making observations on the data that has been given to us. We plan to compile our findings and create a visual representation by the time of our next TA meeting.
+
+Problem: There are no issues at this current time.
