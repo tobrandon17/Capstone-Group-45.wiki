@@ -1,1 +1,1 @@
-filler
+[Week 1 Blog]Mike Truong(https://github.com/tobrandon17/Capstone-Group-45/wiki/Mike-Truong-Spring-Blog-%23-1)
