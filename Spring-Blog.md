@@ -13,3 +13,5 @@ https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-S2017-Week-1-Brando
 https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-S2017-Week-2-Brandon
 https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-S2017-Week-3-Brandon
 https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-S2017-Week-4-Brandon
+https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-S2017-Week-5-Brandon
+https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-S2017-Week-6-Brandon
