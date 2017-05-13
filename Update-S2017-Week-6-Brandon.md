@@ -1,0 +1,5 @@
+Progress: Currently, I am working on gathering approximate values to estimate the number of salaried workers to allocate to second shift. I was able to constrain it to the lots around the factory and determine the values of the non-salaried employees. However, Boeing was unable to provide me information regarding the number of stalls within each lot as they do not have the authorization to access it.  
+
+Plan: Further research the average amount of stalls within parking structures in factories. Though this will hinder the accuracy, it will provide insight in the form of a mockup. I will also be planning the finalizing components to complete the analysis regarding this.
+
+Problem: Having to come up with an estimate of a number of parking stalls sets my analysis back as I now have to research an additional component. Given the time constraint, I may be unable to provide an accurate percentage during the meeting on Monday.
