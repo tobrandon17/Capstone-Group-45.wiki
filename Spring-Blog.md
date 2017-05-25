@@ -1,5 +1,5 @@
 [Week 1 Blog - Mike Truong](https://github.com/tobrandon17/Capstone-Group-45/wiki/Mike-Truong-Spring-Blog-%23-1)
-[Final week Blog - Mike Truong)(https://github.com/tobrandon17/Capstone-Group-45/wiki/Final-Blog---Mike-Truong)
+[Final week Blog - Mike Truong](https://github.com/tobrandon17/Capstone-Group-45/wiki/Final-Blog---Mike-Truong)
 
 
 Michael
