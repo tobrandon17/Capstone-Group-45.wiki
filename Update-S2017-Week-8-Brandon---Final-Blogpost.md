@@ -5,6 +5,7 @@ Plan: Our final deliverable is being compiled at the moment. The expected comple
 Problem: There are no problems at this moment.
 
 **FINAL BLOGPOST Write-up**
+
 Redoing this project, I would have most likely approached the analysis and design of the algorithm differently. Initially, we were trying to analyze traffic data but not many of the constraints on the site. We later found out that it was primarily the parking lot that was the main issue on the site.
 
 The biggest skill that I've learned is detailed data analysis/compilation as well as arranging professional documents with the use of teX. Some additional skills that I have improved on are working under pressure regarding short deadlines and forecasting the potential difficulties of a project if given minimal details. 
