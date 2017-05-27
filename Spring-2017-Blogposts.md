@@ -12,6 +12,7 @@ https://github.com/tobrandon17/Capstone-Group-45/wiki/s17w4-Michael
 https://github.com/tobrandon17/Capstone-Group-45/wiki/s17w5-Michael
 https://github.com/tobrandon17/Capstone-Group-45/wiki/s17w6-Michael
 https://github.com/tobrandon17/Capstone-Group-45/wiki/s17w7-Michael
+https://github.com/tobrandon17/Capstone-Group-45/wiki/s17w8-Michael-last-post
 
 Brandon
 
