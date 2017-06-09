@@ -9,7 +9,7 @@ https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-W2016-Week-2-Brando
 https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-michael-w2
 
 [Week 3]
-https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-Week-3
+https://github.com/tobrandon17/Capstone-Group-45/wiki/s17w3-Michael
 
 [Week 4]
 
