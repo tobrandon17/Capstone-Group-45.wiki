@@ -1,7 +1,7 @@
 [Week 1]
 
 https://github.com/tobrandon17/Capstone-Group-45/wiki/Update-W2016-Week-1-Brandon
-https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-week1
+https://github.com/tobrandon17/Capstone-Group-45/wiki/w17-Michael-w1
 
 [Week 2]
 
